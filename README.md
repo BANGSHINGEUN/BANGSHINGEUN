@@ -28,12 +28,6 @@ and trained and evaluated DQN + MCTS agents in that environment. The repository 
 code and datasets for reference; my additions live in `persona/`, `verify_persona/`, `train_persona.py` and
 `evaluate_persona*.py`.
 
-### [GoogleScholarCitationOrder](https://github.com/BANGSHINGEUN/GoogleScholarCitationOrder) — Google Scholar results ranked by citations
-Google Scholar does not sort search results by citation count, so this does: Selenium scraping with
-pagination, year and minimum-citation filters, and JSON/CSV export, exposed both as a CLI
-(`scholar_search.sh`) and as a FastAPI service over SQLAlchemy storage. Containerized with Docker Compose,
-with a pytest suite.
-
 ### [continuousGFN-MaxEntDP](https://github.com/BANGSHINGEUN/continuousGFN-MaxEntDP) — continuous GFlowNets on a synthetic task
 Experiments on the synthetic continuous task from the Continuous GFlowNets paper: trajectory-balance and
 max-entropy objectives, tied forward/backward policy parameterization, component and schedule sweeps, and
