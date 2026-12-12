@@ -1,6 +1,6 @@
 # Shingeun Bang
 
-**PhD student in Data Science — Seoul National University, [Oh Research Group](https://minoh.io)**
+**PhD student in Data Science — Seoul National University, advised by [Prof. Min-hwan Oh](https://minoh.io)**
 
 Diversity-preserving RL & RL-guided generative models: **GFlowNets**, **diffusion / flow matching**, and **LLM / recommender systems**.
 
